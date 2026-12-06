@@ -1,20 +1,26 @@
-# Monis Labs
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/org-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/org-banner-light.svg">
+    <img alt="Monis Labs" src="assets/org-banner-light.svg" width="100%">
+  </picture>
+</p>
 
-**Native Apple-ecosystem remote Mac control.**
+<p align="center">
+  <strong>English</strong> | <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-We build [**Monis**](https://monislabs.com) — a fast, native remote desktop, precision trackpad, and real terminal app for controlling your Mac from iPhone and iPad over local network or across the internet.
+We build **[Monis](https://monislabs.com)**—a native macOS, iOS, and iPadOS app for accessing your Mac away from your desk with responsive `ScreenCaptureKit` + `Metal` streaming, precision trackpad & touch controls, a native PTY terminal, file transfer, and end-to-end post-quantum encryption.
 
-### What Monis focuses on
-- **Crisp 60 fps native desktop** powered by `ScreenCaptureKit`, hardware `VideoToolbox` H.264, and `Metal` rendering
-- **Precision trackpad & direct touch** built for iPhone and iPad ergonomics, with full keyboard, shortcut, and IME support
-- **Native PTY terminal, shared folder file transfer, and clipboard sync** without third-party cloud relays holding your data
-- **Private by design** — explicit Mac-side pairing approval, Keychain-backed trust, and end-to-end encrypted device-to-device sessions
+### Repositories
+
+| Repository | Description | License |
+| :--- | :--- | :--- |
+| **[monislabs/monis](https://github.com/monislabs/monis)** | Product overview, release updates, bug reports, and feature requests for Monis on Mac, iPhone, and iPad. | Commercial |
+| **[monislabs/coordinator](https://github.com/monislabs/coordinator)** | **Monis Server** — Open-source self-hosted peer-to-peer signaling & RFC 5389 STUN server (`< 15 MB` Go binary, zero media relay). | Apache 2.0 |
 
 ### Links
-- Website: [monislabs.com](https://monislabs.com)
-- Feedback & Issues: [monislabs/monis](https://github.com/monislabs/monis/issues)
-- Support: [support@monislabs.com](mailto:support@monislabs.com)
 
----
-
-<sub>© 2026 Monis Labs LLC · Albuquerque, NM</sub>
+- **Website:** [monislabs.com](https://monislabs.com)
+- **Setup Guide:** [monislabs.com/guide.html](https://monislabs.com/guide.html)
+- **Support:** [support@monislabs.com](mailto:support@monislabs.com) | **Security:** [security@monislabs.com](mailto:security@monislabs.com)

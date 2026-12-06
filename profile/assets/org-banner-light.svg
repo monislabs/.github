@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" fill="none">
+  <defs>
+    <linearGradient id="obg-org-l" x1="0" y1="0" x2="960" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="194" rx="20" fill="url(#obg-org-l)" stroke="#E2E8F0" stroke-width="1.5"/>
+  
+  <defs>
+    <linearGradient id="sq-org-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="src-org-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#86E3FC"/>
+      <stop offset="100%" stop-color="#40B2F5"/>
+    </linearGradient>
+    <linearGradient id="phn-org-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3CA0FA"/>
+      <stop offset="100%" stop-color="#1C6BE8"/>
+    </linearGradient>
+    <linearGradient id="mir-org-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2442D8"/>
+      <stop offset="100%" stop-color="#4332C4"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(40,42)">
+    <rect x="0" y="0" width="112" height="112" rx="25.2" fill="url(#sq-org-l)" stroke="#DBEAFE" stroke-width="1.5"/>
+    <g transform="scale(0.109375)">
+      <rect x="218" y="216" width="590" height="381.38" rx="56" fill="url(#src-org-l)" fill-opacity="0.92"/>
+      <rect x="354" y="474" width="490" height="316.74" rx="46" fill="url(#mir-org-l)" fill-opacity="0.88"/>
+      <rect x="180" y="330" width="214" height="404" rx="48" fill="url(#phn-org-l)" fill-opacity="0.95" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="10"/>
+    </g>
+  </g>
+  <text x="180" y="82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#0F172A">Monis Labs</text>
+  <text x="180" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#475569">Native remote Mac access built for the Apple ecosystem — direct peer-to-peer and private by design.</text>
+  <text x="180" y="142" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#64748B">面向 Apple 生态原生打造的点对点 Mac 远程控制与跨端协作软件</text>
+</svg>
