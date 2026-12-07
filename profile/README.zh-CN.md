@@ -1,12 +1,12 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/monis-labs-wordmark-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/monis-labs-wordmark-light.png">
-    <img alt="Monis Labs" src="assets/monis-labs-wordmark-light.png" height="30">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/monis-labs-lockup-dark-v2.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/monis-labs-lockup-light-v2.png">
+    <img alt="Monis Labs" src="assets/monis-labs-lockup-light-v2.png" height="32">
   </picture>
 </p>
 
-[English](README.md) · **简体中文** · [monislabs.com](https://monislabs.com/zh-hans/) · [X (@monislabs)](https://x.com/monislabs) · [技术支持](mailto:support@monislabs.com) · [安全上报](mailto:security@monislabs.com)
+[English](https://github.com/monislabs) · **简体中文** · [monislabs.com](https://monislabs.com/zh-hans/) · [X (@monislabs)](https://x.com/monislabs) · [技术支持](mailto:support@monislabs.com) · [安全上报](mailto:security@monislabs.com)
 
 ---
 

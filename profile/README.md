@@ -1,8 +1,8 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/monis-labs-wordmark-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/monis-labs-wordmark-light.png">
-    <img alt="Monis Labs" src="assets/monis-labs-wordmark-light.png" height="30">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/monis-labs-lockup-dark-v2.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/monis-labs-lockup-light-v2.png">
+    <img alt="Monis Labs" src="assets/monis-labs-lockup-light-v2.png" height="32">
   </picture>
 </p>
 
