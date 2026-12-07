@@ -14,7 +14,7 @@
 
 ### Mission & Vision
 
-| | |
+| Pillar | Commitment |
 | :--- | :--- |
 | **Mission** | Crafting thoughtful, tactile native applications exclusively for Apple platforms — built with obsessive attention to feel, typography, and restraint, earning a permanent place on your Home Screen and Dock. |
 | **Vision** | To make **`by Monis Labs`** a trusted signature of world-class Apple-native craft — where anyone seeing our mark knows the product will feel effortless, crisp, and built to keep. |
